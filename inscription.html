@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+
+        <meta charset="utf-8">
+        <title>Inscription Page!!</title>
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+
+
+
+    <body>
+
+        <h1>Bienvenue Sur GuyMaito social network</h1>
+        <!------------------------------------------------------------ Tableaux de structure ------------------------------------------------>
+        <table>
+
+            <!-------------------------------------------------------------input nom------------------------------------------------------------->
+            <tr>
+                <td>
+                    <form action="" method="get" enctype="multipart/form-data">
+                        <label for="nom">Nom :</label>
+                        <br>
+                        <input type="text" value="" name="nom" placeholder="Votre nom ici !" id="nom">
+                    </form>
+                </td>
+            </tr>
+
+            <!-------------------------------------------------------------input prenom------------------------------------------------------------->
+            <tr>
+                <td>
+                    <form action="" method="get" enctype="multipart/form-data">
+                        <label for="pre">Prenom (s) :</label>
+                        <br>
+                        <input type="text" value="" name="prenom" placeholder="Votre prenom ici !" id="pre">
+                    </form>
+                </td>
+            </tr>
+            <!-------------------------------------------------------------input address------------------------------------------------------------->
+            <tr>
+                <td>
+                    <form action="" method="get" enctype="multipart/form-data">
+                        <label for="add">Address :</label> 
+                        <br>
+                        <input type="text" value="" name="adress" placeholder="Votre adress ici !" id="add">
+                    </form>
+                </td>
+            </tr>
+            <!-------------------------------------------------------------input genre------------------------------------------------------------->
+            <tr>
+                <td>
+                    <form action="" method="get" enctype="multipart/form-data">
+                    <label>Genre :</label>
+                    <br><br>
+                    <span class="ip_choix">Masculin</span><input type="radio" name="genre" value="M">
+                    <span class="ip_choix">Feminin</span> <input type="radio" name="genre" value="F">
+                    </form>
+                </td>
+            </tr>
+            <!-------------------------------------------------------------input telephone------------------------------------------------------------->
+            <tr>
+                <td>
+                    <form action="" method="get" enctype="multipart/form-data">
+                        <label for="tel">Telephone :</label> 
+                        <br>
+                        <input type="tel" value="" name="tel" placeholder="Votre numero de telephone ici !" id="tel">
+                    </form>
+                </td>
+            </tr>
+            <!-------------------------------------------------------------input email------------------------------------------------------------->
+            <tr>
+                <td>
+                    <form action="" method="get" enctype="multipart/form-data">
+                        <label for="email">Email* :</label> 
+                        <br>
+                        <input type="email" value="" name="email" placeholder="Votre adress email ici !" id="email" required>
+                    </form>
+                </td>
+            </tr>
+            <!-------------------------------------------------------------input date de naissance------------------------------------------------------------->
+            <tr>
+                <td>
+                    <form action="" method="get" enctype="multipart/form-data">
+                        <label for="date">Date de naissance :</label> 
+                        <br>
+                        <input type="date" value="" name="date" placeholder="Votre adress date de naissance ici !" id="date">
+                    </form>
+                </td>
+            </tr>
+            <!-------------------------------------------------------------input departement------------------------------------------------------------->
+            <tr>
+                <td>
+                    <form action="" method="get" enctype="multipart/form-data">
+                        <label for="dep">Departement :</label> 
+                        <br>
+                        <select name="dep" id="dep">
+                            <option value="git">Génie informatique</option>
+                            <option value="eco">Economie</option>
+                            <option value="droit">Droit</option>
+                            <option value="miage">Miage</option>
+                            <option value="vide" selected>--Selectionner un departement --</option>
+                        </select>
+                    </form>
+                </td>
+            </tr>
+            <!-------------------------------------------------------------input langue parlés------------------------------------------------------------->
+            <tr>
+                <td>
+                    <form action="" method="get" enctype="multipart/form-data">
+
+                     <label for="">Langue parlés :</label>
+                    <br><br>
+                    <span class="ip_choix">Français:</span> <input type="checkbox"> <br>
+                    <span class="ip_choix">Anglais:</span> <input type="checkbox"> <br>
+                    <span class="ip_choix">Espagnol:</span> <input type="checkbox"> <br>
+                    <span class="ip_choix">Arabe:</span> <input type="checkbox"> <br><br>                               
+                    </form>
+                </td>
+            </tr>
+            <!-------------------------------------------------------------input couleur préféré------------------------------------------------------------->
+            <tr>
+                <td>
+                    <form action="" method="get" enctype="multipart/form-data">
+                        <label for="">Choisir votre couleur préférée :</label> 
+                        <br><br>
+                        <input type="color">
+                    </form>
+                </td>
+            </tr>
+            <!-------------------------------------------------------------input selectionner votre CV------------------------------------------------------------->
+            <tr>
+                <td>
+                    <form action="" method="get" enctype="multipart/form-data">
+                        <label for="">Selectionner votre CV</label> 
+                        <br>
+                        <input type="file">
+                    </form>
+                </td>
+            </tr>
+            <!---------------------------------------------------------------zone de texte------------------------------------------------------------->
+            <tr>
+                <td>
+                    <form action="" method="get" enctype="multipart/form-data">
+                        <label for="">Message (Facultatif!!):</label>
+                        <br>
+                        <textarea name="" id="" cols="25" rows="5"></textarea>
+                    </form>
+                </td>
+            </tr>
+            <!-------------------------------------------------------------input j'accepte les condition------------------------------------------------------------->
+            <tr>
+                <td>
+                    <form action="" method="get" enctype="multipart/form-data">
+                        <label for="">j'accepte les condition</label>
+                        <br> 
+                        <input type="checkbox" name="" id="" checked="checked">
+                    </form>
+                </td>
+            </tr>
+            <!-------------------------------------------------------------input bouton annuler et enregistrer------------------------------------------------------------->
+            <tr>
+                <td>
+                    <form action="" method="get" enctype="multipart/form-data">
+                        <input type="reset" name="Annuler" id="" value="Annuler">
+                        <input type="submit" name="Envoyer" id="" value="Enregistrer">
+                    </form>
+                </td>
+            </tr>
+
+        </table>
+        <br>
+        <a href="index.html">Retour à la page de connexion</a>
+
+
+
+
+
+    </body>
+
+</html>
