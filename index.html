@@ -15,35 +15,31 @@
 
     <!------------------------------------------------------------ Tableaux de structure ------------------------------------------------>
 
+        <form action="" method="get" enctype="multipart/form-data">
         <table>
         <!---------------------------------------------input email--------------------------------------------->
            <tr>
                 <td colspan="2">
-                    <form action="" method="get" enctype="multipart/form-data">
                          <label for="email">User Email* :</label> <!-- input identifiant-->
                          <br>
                          <input type="email" value="" name="email" placeholder="Votre adress email ici !" id="email" required>
-                    </form>      
                 </td>
            </tr>
         <!----------------------------------------------input password--------------------------------------------->
            <tr>
 
                 <td colspan="2">
-                    <form action="" method="get" enctype="multipart/form-data">
                          <label for="password">Password* :</label> <!-- input mot de passe-->
                          <br>
                          <input type="password" value="" name="password" placeholder="Votre mot de passe ici !"
                           id="password" required pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{8,}">
-                    </form>      
                 </td>
            </tr>
         <!------------------------------------------------input connexion------------------------------------------------>
            <tr>
                 <td colspan="2">
-                    <form action="" method="get" enctype="multipart/form-data">
                         <input type="submit" value="Connexion">
-                    </form>          <!-- bouton connexion-->
+                    <!-- bouton connexion-->
                 </td>
            </tr>
         <!-------------------------------------------------Lien vers inscription et mot de passe oublié---------------------------------------------->
@@ -57,6 +53,7 @@
            </tr>
 
         </table>
+        </form>
 
 
     </body>
